@@ -985,5 +985,19 @@
    "Thiruvananthapuram"
   ],
   "weather": true
+ },
+ {
+  "date": "2026-11-28",
+  "orders": 329,
+  "revenue": 139994,
+  "new_customers": 20,
+  "rain_cities": [
+   "Coimbatore",
+   "Kochi",
+   "Madurai",
+   "Mangaluru",
+   "Puducherry"
+  ],
+  "weather": true
  }
 ]
