@@ -1,5 +1,5 @@
 """
-Food Delivery Live: FastAPI backend for the live website.
+Food Delivery Analytics Platform: FastAPI backend for the live website.
 
   uvicorn app.main:app --host 0.0.0.0 --port 8000
 
@@ -27,7 +27,7 @@ IST = timezone(timedelta(hours=5, minutes=30))
 HERE = os.path.dirname(os.path.abspath(__file__))
 STARTED = time.time()
 
-app = FastAPI(title="Food Delivery Live API",
+app = FastAPI(title="Food Delivery Analytics Platform API",
               description="Live orders, analytics and an AI analyst on a MySQL food-delivery database. "
                           "Orders are simulated; the weather is real.",
               version="1.0")

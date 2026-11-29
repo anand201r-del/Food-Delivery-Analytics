@@ -1,4 +1,6 @@
-# 🍔 Food Delivery Platform — Database Design & SQL Analytics
+# 🍔 Food Delivery Analytics Platform
+
+*MySQL database, SQL analytics and a live data pipeline for a Swiggy/Zomato-style app across 49 Indian cities.*
 
 A complete **MySQL** database behind a Swiggy / Zomato–style food delivery app: a normalized schema,
 **1,00,000 realistic orders across 49 cities in every Indian state**, business logic written as **stored procedures, triggers and transactions**,
@@ -54,7 +56,7 @@ Orders are simulated; the weather is real. Each day uses its own random seed, so
 ## 🗂️ Project structure
 
 ```
-Food Delivery System/
+Food-Delivery-Analytics/
 ├── ARCHITECTURE.md             # architecture diagram, components, design decisions
 ├── 01_schema.sql               # database + 12 tables, keys, constraints
 ├── 02_generate_data.py         # Python data generator (1 lakh orders, every state; no Faker needed)

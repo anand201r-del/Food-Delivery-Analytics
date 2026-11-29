@@ -1,5 +1,5 @@
 -- =====================================================================
---  Food Delivery Platform - Indexing & Query Performance
+--  Food Delivery Analytics Platform - Indexing & Query Performance
 --  File   : 05_indexes_performance.sql
 --  Phase  : 3 - indexes on frequently searched columns, EXPLAIN before/after
 --  Engine : MySQL 8.0+ (tested on MySQL 9.6)

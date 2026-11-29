@@ -1,5 +1,5 @@
 """
-Food Delivery Platform - Realistic Data Generator
+Food Delivery Analytics Platform - Realistic Data Generator
 File   : 02_generate_data.py
 Phase  : 2 - Fill the food_delivery database with realistic data
 Author : Anand Kumar

@@ -1,5 +1,5 @@
 -- =====================================================================
---  Food Delivery Platform - Business Analysis Queries
+--  Food Delivery Analytics Platform - Business Analysis Queries
 --  File   : 03_analysis_queries.sql
 --  Phase  : 2 - 34 business questions answered with SQL
 --  Engine : MySQL 8.0+ (tested on MySQL 9.6)

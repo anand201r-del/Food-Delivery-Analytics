@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Food Delivery Live</title>
+<title>Food Delivery Analytics Platform · Live</title>
 <meta name="description" content="Live food-delivery operations across 49 Indian cities: orders flowing through a MySQL database in real time, analytics and an AI analyst. Simulated orders, real weather.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -150,7 +150,7 @@ footer a:hover { color: var(--text); }
 
 @media (max-width: 980px) { .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); } .grid2 { grid-template-columns: 1fr; } .ins { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) {
-  .nav nav, .btn.bi { display: none; } .nav { gap: 10px; } .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ins { grid-template-columns: 1fr; }
+  .nav nav, .btn.bi { display: none; } .nav { gap: 10px; } .bn-x { display: none; } .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ins { grid-template-columns: 1fr; }
   .feed li { grid-template-columns: 1fr auto; } .feed li .pill { grid-column: 1 / -1; justify-self: start; }
   .pipeline { grid-template-columns: repeat(2, 1fr); } .pipeline div:nth-child(2) { border-right: 0; } .pipeline div { border-bottom: 1px solid var(--line); }
   footer .cols { grid-template-columns: 1fr; } .ask form { flex-direction: column; } .srow { grid-template-columns: 100px 1fr 64px; }
@@ -161,7 +161,7 @@ footer a:hover { color: var(--text); }
 <body>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top"><span class="logo" aria-hidden="true">🍛</span>Food Delivery Live</a>
+    <a class="brand" href="#top"><span class="logo" aria-hidden="true">🍛</span>Food Delivery Analytics<span class="bn-x">&nbsp;Platform</span></a>
     <nav aria-label="Sections"><a href="#live">Live orders</a><a href="#ask">Ask AI</a><a href="#analytics">Analytics</a><a href="#insights">Insights</a></nav>
     <span class="sp"></span>
     <a class="btn bi" href="https://anand201r-del.github.io/Food-Delivery-Analytics/" target="_blank" rel="noopener">Full BI report</a>
@@ -244,7 +244,7 @@ footer a:hover { color: var(--text); }
 
 <footer>
   <div class="wrap cols">
-    <div><h4>Food Delivery Live</h4>A portfolio project by <b>Anand Kumar</b> (M.Tech CSE, IIIT Guwahati): MySQL schema, stored procedures, triggers and indexes, a Python order simulator, a FastAPI backend and an AI analyst.<br><br><b>Orders, customers and restaurants are simulated.</b> The rainfall is real (Open-Meteo). Not affiliated with Swiggy or Zomato. AI answers can be wrong; check the SQL shown with each answer.</div>
+    <div><h4>Food Delivery Analytics Platform</h4>A portfolio project by <b>Anand Kumar</b> (M.Tech CSE, IIIT Guwahati): MySQL schema, stored procedures, triggers and indexes, a Python order simulator, a FastAPI backend and an AI analyst.<br><br><b>Orders, customers and restaurants are simulated.</b> The rainfall is real (Open-Meteo). Not affiliated with Swiggy or Zomato. AI answers can be wrong; check the SQL shown with each answer.</div>
     <div><h4>Explore</h4><a href="#live">Live orders</a><a href="#ask">Ask AI</a><a href="#analytics">Analytics</a><a href="/docs">API docs</a></div>
     <div><h4>Project</h4><a href="https://github.com/anand201r-del/Food-Delivery-Analytics" target="_blank" rel="noopener">GitHub repository</a><a href="https://anand201r-del.github.io/Food-Delivery-Analytics/" target="_blank" rel="noopener">Full BI report</a><a href="https://github.com/anand201r-del/Food-Delivery-Analytics/blob/main/ARCHITECTURE.md" target="_blank" rel="noopener">Architecture</a></div>
   </div>

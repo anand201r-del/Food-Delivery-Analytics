@@ -1,5 +1,5 @@
 -- =====================================================================
---  Food Delivery Platform Database (Swiggy / Zomato style)
+--  Food Delivery Analytics Platform - Database (Swiggy / Zomato style)
 --  File   : 01_schema.sql
 --  Phase  : 1 - Schema design (3NF, PK/FK, constraints)
 --  Engine : MySQL 8.0+

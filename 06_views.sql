@@ -1,5 +1,5 @@
 -- =====================================================================
---  Food Delivery Platform - Reporting Views (for managers & dashboards)
+--  Food Delivery Analytics Platform - Reporting Views (for managers & dashboards)
 --  File   : 06_views.sql
 --  Phase  : 3/4 - ready-made reports; Power BI / Tableau read these views
 --  Engine : MySQL 8.0+ (tested on MySQL 9.6)

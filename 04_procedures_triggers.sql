@@ -1,5 +1,5 @@
 -- =====================================================================
---  Food Delivery Platform - Stored Procedures, Triggers & Transactions
+--  Food Delivery Analytics Platform - Stored Procedures, Triggers & Transactions
 --  File   : 04_procedures_triggers.sql
 --  Phase  : 3 - business logic inside the database
 --  Engine : MySQL 8.0+ (tested on MySQL 9.6)
