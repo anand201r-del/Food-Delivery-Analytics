@@ -999,5 +999,16 @@
    "Puducherry"
   ],
   "weather": true
+ },
+ {
+  "date": "2026-11-29",
+  "orders": 336,
+  "revenue": 139193,
+  "new_customers": 21,
+  "rain_cities": [
+   "Coimbatore",
+   "Kochi"
+  ],
+  "weather": true
  }
 ]
