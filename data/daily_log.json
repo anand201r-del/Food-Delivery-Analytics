@@ -1018,5 +1018,15 @@
   "new_customers": 25,
   "rain_cities": [],
   "weather": true
+ },
+ {
+  "date": "2026-12-01",
+  "orders": 224,
+  "revenue": 87686,
+  "new_customers": 22,
+  "rain_cities": [
+   "Puducherry"
+  ],
+  "weather": true
  }
 ]
