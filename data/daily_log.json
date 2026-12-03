@@ -1028,5 +1028,27 @@
    "Puducherry"
   ],
   "weather": true
+ },
+ {
+  "date": "2026-12-02",
+  "orders": 226,
+  "revenue": 85342,
+  "new_customers": 14,
+  "rain_cities": [
+   "Coimbatore",
+   "Kochi",
+   "Madurai"
+  ],
+  "weather": true
+ },
+ {
+  "date": "2026-12-03",
+  "orders": 257,
+  "revenue": 104642,
+  "new_customers": 30,
+  "rain_cities": [
+   "Puducherry"
+  ],
+  "weather": true
  }
 ]
