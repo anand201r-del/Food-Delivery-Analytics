@@ -1050,5 +1050,17 @@
    "Puducherry"
   ],
   "weather": true
+ },
+ {
+  "date": "2026-12-04",
+  "orders": 304,
+  "revenue": 130563,
+  "new_customers": 19,
+  "rain_cities": [
+   "Madurai",
+   "Puducherry",
+   "Srinagar"
+  ],
+  "weather": true
  }
 ]
