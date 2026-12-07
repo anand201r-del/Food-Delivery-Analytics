@@ -1074,5 +1074,17 @@
    "Srinagar"
   ],
   "weather": true
+ },
+ {
+  "date": "2026-12-06",
+  "orders": 373,
+  "revenue": 153294,
+  "new_customers": 17,
+  "rain_cities": [
+   "Itanagar",
+   "Shimla",
+   "Srinagar"
+  ],
+  "weather": true
  }
 ]
