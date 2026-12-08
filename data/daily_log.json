@@ -1086,5 +1086,16 @@
    "Srinagar"
   ],
   "weather": true
+ },
+ {
+  "date": "2026-12-07",
+  "orders": 224,
+  "revenue": 97961,
+  "new_customers": 22,
+  "rain_cities": [
+   "Gangtok",
+   "Itanagar"
+  ],
+  "weather": true
  }
 ]
