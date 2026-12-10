@@ -1108,5 +1108,16 @@
    "Itanagar"
   ],
   "weather": true
+ },
+ {
+  "date": "2026-12-09",
+  "orders": 231,
+  "revenue": 101185,
+  "new_customers": 19,
+  "rain_cities": [
+   "Dimapur",
+   "Gangtok"
+  ],
+  "weather": true
  }
 ]
