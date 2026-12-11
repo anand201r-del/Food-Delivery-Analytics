@@ -1119,5 +1119,20 @@
    "Gangtok"
   ],
   "weather": true
+ },
+ {
+  "date": "2026-12-10",
+  "orders": 243,
+  "revenue": 97204,
+  "new_customers": 17,
+  "rain_cities": [
+   "Amritsar",
+   "Chandigarh",
+   "Dehradun",
+   "Ludhiana",
+   "Shimla",
+   "Srinagar"
+  ],
+  "weather": true
  }
 ]
