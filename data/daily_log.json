@@ -1134,5 +1134,18 @@
    "Srinagar"
   ],
   "weather": true
+ },
+ {
+  "date": "2026-12-11",
+  "orders": 343,
+  "revenue": 140084,
+  "new_customers": 15,
+  "rain_cities": [
+   "Amritsar",
+   "Chandigarh",
+   "Dehradun",
+   "Shimla"
+  ],
+  "weather": true
  }
 ]
