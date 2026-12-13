@@ -1147,5 +1147,18 @@
    "Shimla"
   ],
   "weather": true
+ },
+ {
+  "date": "2026-12-12",
+  "orders": 356,
+  "revenue": 140676,
+  "new_customers": 22,
+  "rain_cities": [
+   "Dehradun",
+   "Delhi",
+   "Noida",
+   "Patna"
+  ],
+  "weather": true
  }
 ]
