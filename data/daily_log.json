@@ -1160,5 +1160,22 @@
    "Patna"
   ],
   "weather": true
+ },
+ {
+  "date": "2026-12-13",
+  "orders": 392,
+  "revenue": 159106,
+  "new_customers": 18,
+  "rain_cities": [
+   "Agartala",
+   "Dimapur",
+   "Gangtok",
+   "Imphal",
+   "Itanagar",
+   "Kolkata",
+   "Shillong",
+   "Siliguri"
+  ],
+  "weather": true
  }
 ]
