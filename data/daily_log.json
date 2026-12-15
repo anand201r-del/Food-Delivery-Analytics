@@ -1177,5 +1177,18 @@
    "Siliguri"
   ],
   "weather": true
+ },
+ {
+  "date": "2026-12-14",
+  "orders": 249,
+  "revenue": 98642,
+  "new_customers": 17,
+  "rain_cities": [
+   "Aizawl",
+   "Dimapur",
+   "Gangtok",
+   "Itanagar"
+  ],
+  "weather": true
  }
 ]
