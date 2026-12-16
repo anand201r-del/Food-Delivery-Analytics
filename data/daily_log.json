@@ -1190,5 +1190,17 @@
    "Itanagar"
   ],
   "weather": true
+ },
+ {
+  "date": "2026-12-15",
+  "orders": 233,
+  "revenue": 97218,
+  "new_customers": 16,
+  "rain_cities": [
+   "Itanagar",
+   "Thiruvananthapuram",
+   "Visakhapatnam"
+  ],
+  "weather": true
  }
 ]
