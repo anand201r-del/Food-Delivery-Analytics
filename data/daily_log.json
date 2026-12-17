@@ -1202,5 +1202,15 @@
    "Visakhapatnam"
   ],
   "weather": true
+ },
+ {
+  "date": "2026-12-16",
+  "orders": 263,
+  "revenue": 101803,
+  "new_customers": 15,
+  "rain_cities": [
+   "Srinagar"
+  ],
+  "weather": true
  }
 ]
