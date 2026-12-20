@@ -1236,5 +1236,15 @@
   "new_customers": 19,
   "rain_cities": [],
   "weather": true
+ },
+ {
+  "date": "2026-12-20",
+  "orders": 389,
+  "revenue": 157136,
+  "new_customers": 17,
+  "rain_cities": [
+   "Chennai"
+  ],
+  "weather": true
  }
 ]
