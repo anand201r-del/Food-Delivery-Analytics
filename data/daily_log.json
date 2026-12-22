@@ -1246,5 +1246,15 @@
    "Chennai"
   ],
   "weather": true
+ },
+ {
+  "date": "2026-12-21",
+  "orders": 284,
+  "revenue": 116897,
+  "new_customers": 16,
+  "rain_cities": [
+   "Srinagar"
+  ],
+  "weather": true
  }
 ]
