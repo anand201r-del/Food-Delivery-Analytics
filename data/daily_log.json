@@ -1267,5 +1267,13 @@
    "Srinagar"
   ],
   "weather": true
+ },
+ {
+  "date": "2026-12-23",
+  "orders": 262,
+  "revenue": 113004,
+  "new_customers": 20,
+  "rain_cities": [],
+  "weather": true
  }
 ]
