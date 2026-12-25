@@ -1283,5 +1283,19 @@
   "new_customers": 17,
   "rain_cities": [],
   "weather": true
+ },
+ {
+  "date": "2026-12-25",
+  "orders": 358,
+  "revenue": 154891,
+  "new_customers": 20,
+  "rain_cities": [
+   "Amritsar",
+   "Ludhiana",
+   "Shimla",
+   "Srinagar",
+   "Thiruvananthapuram"
+  ],
+  "weather": true
  }
 ]
