@@ -1297,5 +1297,17 @@
    "Thiruvananthapuram"
   ],
   "weather": true
+ },
+ {
+  "date": "2026-12-26",
+  "orders": 385,
+  "revenue": 148451,
+  "new_customers": 19,
+  "rain_cities": [
+   "Amritsar",
+   "Ludhiana",
+   "Srinagar"
+  ],
+  "weather": true
  }
 ]
