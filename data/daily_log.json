@@ -1339,5 +1339,18 @@
    "Shimla"
   ],
   "weather": true
+ },
+ {
+  "date": "2026-12-29",
+  "orders": 280,
+  "revenue": 120652,
+  "new_customers": 20,
+  "rain_cities": [
+   "Dehradun",
+   "Noida",
+   "Puducherry",
+   "Shimla"
+  ],
+  "weather": true
  }
 ]
