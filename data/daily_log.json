@@ -1352,5 +1352,13 @@
    "Shimla"
   ],
   "weather": true
+ },
+ {
+  "date": "2026-12-30",
+  "orders": 296,
+  "revenue": 112482,
+  "new_customers": 15,
+  "rain_cities": [],
+  "weather": true
  }
 ]
