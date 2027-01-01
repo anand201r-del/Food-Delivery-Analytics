@@ -1360,5 +1360,13 @@
   "new_customers": 15,
   "rain_cities": [],
   "weather": true
+ },
+ {
+  "date": "2026-12-31",
+  "orders": 318,
+  "revenue": 129210,
+  "new_customers": 22,
+  "rain_cities": [],
+  "weather": true
  }
 ]
